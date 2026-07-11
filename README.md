@@ -133,6 +133,17 @@ My primary contributions include:
 
 ---
 
+## ⚙ Installation
+
+1. Clone this repository.
+2. Import `satria_db.sql` into MySQL.
+3. Place the project inside the `htdocs` directory.
+4. Configure the database connection in `config/database.php`.
+5. Start Apache and MySQL using XAMPP.
+6. Open the project in your browser.
+
+---
+
 ## ⚠ Notes
 
 - This project is intended for learning and portfolio purposes.
