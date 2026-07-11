@@ -6,6 +6,12 @@ A web-based Academic Information System developed as a university group project 
 
 ---
 
+## Live Demo
+
+satria.wuaze.com
+
+---
+
 ## 📌 Overview
 
 SATRIA is an academic management system that provides different dashboards based on user roles.
